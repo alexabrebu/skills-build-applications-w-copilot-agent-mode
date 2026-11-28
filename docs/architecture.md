@@ -6,9 +6,9 @@ OctoFit Tracker is a three-tier application for a school fitness program. The st
 
 ## Tier boundaries
 
-- **Presentation tier**: React 19, Vite, React Router, Bootstrap, and a shared API client in `octofit-tracker/frontend/src`.
-- **Logic tier**: Express and TypeScript routes/services in `octofit-tracker/backend/src` expose `/api/*` behavior on port `8000`.
-- **Data tier**: Mongoose models and seed data in `octofit-tracker/backend/src/models` and `src/scripts/seed.ts` persist to MongoDB on port `27017`.
+- **Presentation tier**: React 19, Vite, React Router, and Bootstrap provide the UI in `octofit-tracker/frontend/src`; a shared API client owns browser requests to the `/api` endpoints.
+- **Logic tier**: Express and TypeScript routes and services in `octofit-tracker/backend/src` validate requests, implement `/api/*` behavior, and run on port `8000`.
+- **Data tier**: Mongoose models in `octofit-tracker/backend/src/models` and seed data in `octofit-tracker/backend/src/scripts/seed.ts` persist application records to MongoDB on port `27017`.
 
 ## Ports and environment rules
 
